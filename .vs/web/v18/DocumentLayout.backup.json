@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dev\\Documents\\web\\web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\controllers\\carroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\controllers\\carroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B55A9A-91FC-4046-A6B0-2312E48554A6}|veiculos-api\\veiculos-api.csproj|c:\\users\\dev\\documents\\web\\web\\veiculos-api\\models\\veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B55A9A-91FC-4046-A6B0-2312E48554A6}|veiculos-api\\veiculos-api.csproj|solutionrelative:veiculos-api\\models\\veiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B55A9A-91FC-4046-A6B0-2312E48554A6}|veiculos-api\\veiculos-api.csproj|c:\\users\\dev\\documents\\web\\web\\veiculos-api\\controllers\\veiculoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B55A9A-91FC-4046-A6B0-2312E48554A6}|veiculos-api\\veiculos-api.csproj|solutionrelative:veiculos-api\\controllers\\veiculoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 76,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Web.config",
+              "RelativeDocumentMoniker": "web-api\\Web.config",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Web.config",
+              "RelativeToolTip": "web-api\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-04T01:27:24.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "web-api\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "web-api\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:19:16.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarrosController.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Controllers\\CarrosController.cs",
+              "RelativeDocumentMoniker": "web-api\\Controllers\\CarrosController.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Controllers\\CarrosController.cs",
+              "RelativeToolTip": "web-api\\Controllers\\CarrosController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:56:33.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "web-api\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "web-api\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:54:51.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VeiculosController.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\veiculos-api\\Controllers\\VeiculosController.cs",
+              "RelativeDocumentMoniker": "veiculos-api\\Controllers\\VeiculosController.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\veiculos-api\\Controllers\\VeiculosController.cs",
+              "RelativeToolTip": "veiculos-api\\Controllers\\VeiculosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:54:29.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Veiculo.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\veiculos-api\\Models\\Veiculo.cs",
+              "RelativeDocumentMoniker": "veiculos-api\\Models\\Veiculo.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\veiculos-api\\Models\\Veiculo.cs",
+              "RelativeToolTip": "veiculos-api\\Models\\Veiculo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:54:25.48Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

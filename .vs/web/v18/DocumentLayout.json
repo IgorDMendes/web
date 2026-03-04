@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dev\\Documents\\web\\web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\controllers\\carroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\controllers\\carroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\repositories\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\repositories\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\repositories\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\repositories\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\tools\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\tools\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\models\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\models\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|c:\\users\\dev\\documents\\web\\web\\web-api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5766E3B7-EC50-42F7-AF4F-B4BB62D7CEA1}|web-api\\web-api.csproj|solutionrelative:web-api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 76,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "web-api\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "web-api\\Controllers\\ProdutosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:59:58.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Carro.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Repositories\\Carro.cs",
+              "RelativeDocumentMoniker": "web-api\\Repositories\\Carro.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Repositories\\Carro.cs",
+              "RelativeToolTip": "web-api\\Repositories\\Carro.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAmwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:52:54.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "web-api\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "web-api\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:49:01.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Repositories\\Usuario.cs",
+              "RelativeDocumentMoniker": "web-api\\Repositories\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Repositories\\Usuario.cs",
+              "RelativeToolTip": "web-api\\Repositories\\Usuario.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAIwBYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:46:56.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Tools\\Logger.cs",
+              "RelativeDocumentMoniker": "web-api\\Tools\\Logger.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Tools\\Logger.cs",
+              "RelativeToolTip": "web-api\\Tools\\Logger.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:46:29.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "web-api\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "web-api\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAwwDoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:37:10.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Carro.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Models\\Carro.cs",
+              "RelativeDocumentMoniker": "web-api\\Models\\Carro.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Models\\Carro.cs",
+              "RelativeToolTip": "web-api\\Models\\Carro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:36:22.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "web-api\\Models\\Login.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Models\\Login.cs",
+              "RelativeToolTip": "web-api\\Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:35:57.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "web-api\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Models\\Usuario.cs",
+              "RelativeToolTip": "web-api\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:31:31.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Web.config",
+              "RelativeDocumentMoniker": "web-api\\Web.config",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Web.config",
+              "RelativeToolTip": "web-api\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-04T01:27:24.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarrosController.cs",
+              "DocumentMoniker": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Controllers\\CarrosController.cs",
+              "RelativeDocumentMoniker": "web-api\\Controllers\\CarrosController.cs",
+              "ToolTip": "C:\\Users\\Dev\\Documents\\web\\web\\web-api\\Controllers\\CarrosController.cs",
+              "RelativeToolTip": "web-api\\Controllers\\CarrosController.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAA8wG8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:56:33.836Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
